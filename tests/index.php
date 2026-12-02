@@ -1,7 +1,5 @@
 <?php
 
-require_once __DIR__.'/index.php';
+require_once __DIR__.'/../vendor/autoload.php';
 
-$kirby = new Kirby;
-
-echo $kirby->render();
+new Kirby(['roots' => ['index' => __DIR__]]);
